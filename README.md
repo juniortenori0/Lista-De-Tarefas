@@ -16,4 +16,4 @@
 <br>
 <br>
 
-<img src="https://github.com/juniortenori0/Lista-De-Tarefas/blob/main/Captura%20de%20tela%202026-12-14%20191149.png?raw=true/>
+<img src="(https://raw.githubusercontent.com/juniortenori0/Lista-De-Tarefas/23b0d9e33f2a0227c88f59d2a64ef78f0543056f/Captura%20de%20tela%202026-12-14%20191149.png)/>
